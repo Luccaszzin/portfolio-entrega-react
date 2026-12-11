@@ -1,0 +1,10 @@
+{
+  "description": "Showcases a personal portfolio highlighting completed projects, skills in Python, JavaScript, HTML, and CSS, and individual project details for professional growth.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
